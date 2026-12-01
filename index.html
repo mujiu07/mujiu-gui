@@ -121,8 +121,9 @@ window.MUJIU = (function () {
       'meta.title': '樊旭阳 · 个人主页',
       'meta.desc': '樊旭阳的个人主页：教育背景、作品项目、更新日志与实时服务器状态。',
       'brand.sub': '图形化个人主页',
-      'nav.main': '主站', 'nav.games': '小游戏', 'nav.ask': '留言箱', 'nav.tools': '工具', 'nav.menu': '菜单',
-      'toc.education': '教育', 'toc.stack': '建站', 'toc.projects': '项目', 'toc.changelog': '日志',
+      'noscript': '本页的滚动入场、仪表盘等效果需要 JavaScript；不开启也能正常阅读全部内容。',
+      'nav.main': '主站', 'nav.games': '小游戏', 'nav.guwen': '古卷', 'nav.ask': '留言箱', 'nav.tools': '工具', 'nav.menu': '菜单',
+      'toc.education': '教育', 'toc.stack': '建站', 'toc.projects': '项目', 'toc.explore': '探索', 'toc.changelog': '日志',
       'toc.server': '状态', 'toc.assistant': '小助手', 'toc.contact': '联系',
       'lang.btn': 'EN', 'lang.aria': '切换到英文',
       'hero.kicker': '// 关于我',
@@ -131,17 +132,17 @@ window.MUJIU = (function () {
       'hero.role': '计算机科学学生 · 在搭一堆小站',
       'hero.motto': '去看世界，去直面危险，去看墙背后的风景，去靠近彼此，去感受。这就是生活的意义。',
       'hero.mottoBy': '——《白日梦想家》',
-      'hero.about': '我是一名计算机专业学生，喜欢构建各种有趣的网络服务，顺手搭了一堆小站。',
+      'hero.about': '我是一名计算机专业学生，兴趣在 AI、交互设计和独立游戏，习惯先把想法做成能点开的东西。',
       'hero.chip1': '🎓 本科在读',
-      'hero.chip2': '🏫 天津大学（TJU）& 香港理工大学（PolyU）',
+      'hero.chip2': '🏫 天津大学香港理工大学深圳未来技术学院',
       'hero.cta1': '✉ 给樊旭阳发邮件',
       'stat.site': 'site stats', 'stat.subsites': '子站点', 'stat.games': '小游戏', 'stat.themes': '主题',
       'stat.now': '现在在做什么',
-      'hero.nowlines': '在搭子站｜在写网络服务｜在维护 mujiu.net',
+      'hero.nowlines': '在写脑电游戏｜在搭子站｜在维护 mujiu.net',
       'stat.mail': '邮箱', 'stat.mailhint': '点输入框即可写信',
       'edu.title': '教育背景', 'edu.sub': 'education',
       'edu.h3': '计算机科学与技术 · 本科在读',
-      'edu.desc': '天津大学（TJU）& 香港理工大学（PolyU）',
+      'edu.desc': '天津大学香港理工大学深圳未来技术学院 · 内地与港澳合作办学',
       'edu.tag1': '计算机科学与技术', 'edu.tag2': '本科在读',
       'stack.title': '这个站怎么搭的', 'stack.sub': 'how this site is built',
       'stack.front': '前端', 'stack.front.list': '页面本体',
@@ -154,13 +155,32 @@ window.MUJIU = (function () {
       'stack.o1': 'Debian 12', 'stack.o2': 'nginx 1.22', 'stack.o3': 'Cloudflare', 'stack.o4': 'rsync 发布', 'stack.o5': 'certbot', 'stack.o6': 'fail2ban',
       'stack.ops.desc': '一台 VPS 跑全部站点：证书自动续签，Cloudflare 挡在前面，本地改完发布一下就能看到。',
       'proj.title': '作品 / 项目', 'proj.sub': 'projects',
-      'proj.1.h': '交互式终端主页', 'proj.1.p': '用命令行风格打造的交互式终端主页，统领各子站点入口。',
-      'proj.2.h': '匿名留言箱', 'proj.2.p': '公开匿名留言箱，所有留言公开可见。',
-      'proj.3.h': '游戏中心', 'proj.3.p': '在线小游戏合集，点进去就能把玩。',
-      'proj.1.t1': 'React', 'proj.1.t2': '终端风格',
-      'proj.2.t1': '留言箱', 'proj.2.t2': '公开',
-      'proj.3.t1': '休闲', 'proj.3.t2': '在线',
+      'proj.1.h': '专注小蛙 · 梦境池塘', 'proj.1.p': '和同学一起做的脑电反馈小游戏：把专注状态变成小蛙的蓄力与跳跃。实验性原型，不是医疗产品。',
+      'proj.2.h': '古卷', 'proj.2.p': '古籍原文检索与阅读，按关键词找到出处，再顺着上下文往下读。',
+      'proj.3.h': '铸律 LAWFORGE', 'proj.3.p': '规则构筑地牢：先定世界怎么运转，再进由这些规则生成的地牢里解谜。早期原型，没有公开试玩。',
+      'proj.4.h': '观微', 'proj.4.p': '以中医药知识为主线的探索型站点，把知识、可交互的人体模型和 AI 解释放在一起。开发中，暂无公开入口。',
+      'proj.5.h': '交互式终端主页', 'proj.5.p': '用命令行风格打造的交互式终端主页，统领各子站点入口。',
+      'proj.6.h': '游戏中心', 'proj.6.p': '在线小游戏合集，点进去就能把玩。',
+      'proj.1.t1': '脑电反馈', 'proj.1.t2': '团队项目',
+      'proj.2.t1': '古籍检索', 'proj.2.t2': '阅读',
+      'proj.3.t1': '独立游戏', 'proj.3.t2': '规则构筑',
+      'proj.3.mini': '早期原型 · 未公开', 'proj.4.mini': '开发中 · 未公开',
+      'proj.4.t1': '中医药知识', 'proj.4.t2': '交互探索',
+      'proj.5.t1': 'React', 'proj.5.t2': '终端风格',
+      'proj.6.t1': '休闲', 'proj.6.t2': '在线',
+      'proj.more': '其他子站',
+      'proj.more.1': '留言箱 · 公开', 'proj.more.2': '知史 · 党课刷题',
+      'proj.more.3': '北洋研习 · 复习手册', 'proj.more.4': '工具盒',
+      'explore.title': '在探索', 'explore.sub': 'exploring',
+      'explore.1.h': '本地大模型', 'explore.1.p': '在 Mac 上跑本地模型，调量化、上下文和加载参数。不指望它替代云端，只想把运行环境留在自己手里。',
+      'explore.2.h': 'ESP32 与小彩屏', 'explore.2.p': '想把网页和软件里的东西挪到实体设备上：先挑一块能长期复用的开发板，配一块小彩屏，从最小闭环点亮开始。',
+      'explore.3.h': 'AI 分身', 'explore.3.p': '就是这页底下那个小助手。人格、可公开的背景、回答边界分开写，不知道的事让它直说不知道。',
+      'explore.1.t1': '量化', 'explore.1.t2': '本地推理',
+      'explore.2.t1': '嵌入式', 'explore.2.t2': '选型',
+      'explore.3.t1': '人设', 'explore.3.t2': '知识库',
       'log.title': '更新日志', 'log.sub': 'changelog · 含 08-25 起的建站记录',
+      'log.14.t': '主页换了批内容：项目从三个到六个',
+      'log.14.p': '作品区补上专注小蛙、古卷、铸律和观微，四个都是还在长的东西；另开一节「在探索」，放本地大模型、ESP32 和这个小助手自己。同时把学院改成完整说法「天津大学香港理工大学深圳未来技术学院（内地与港澳合作办学）」——之前写成两所学校，不准确。顺手修了三处：手机上顶栏被挤成竖排单字、页脚把域名写了两遍、页脚版本号的兜底值还停在 v5.2。子站计数从 3 改成 5。',
       'log.7.t': '服务器上多了个网页工作台',
       'log.7.p': '把 DeepSeek Harness 的网页版挂到了 dsh.mujiu.net：以前只能开终端用的 agent，现在浏览器打开就能接着干活；nginx 反代、独立证书、口令鉴权和 systemd 守护一样没少。装的时候 2G 内存被 OOM 杀过一次，补了 2G swap 才稳住。',
       'log.8.t': '两个党课学习站上线',
@@ -206,7 +226,7 @@ window.MUJIU = (function () {
       'log.1k.t': '从一台空服务器开始',
       'log.1k.p': '买下域名、租了一台香港的小服务器（2 核 2G），清掉前一位租客留下的容器与旧服务，配好交换分区和防火墙；那天定下的原则用到现在：主域名撑门面，子域名放玩具，私密工具不解析域名。',
       'log.note': '08-25 起这几条整理自当时的建站记录，08-26 起另有服务器访问日志佐证。',
-      'log.legend': '版本号 v1.0 → v5.4 是按几次大改归纳的，不是每次提交都编号。',
+      'log.legend': '版本号 v1.0 → v5.5 是按几次大改归纳的，不是每次提交都编号。',
       'server.title': '服务器仪表盘', 'server.sub': 'live · 每 5 秒刷新',
       'server.visitors': '在线访客', 'server.visitors.sub': '最近 60 秒内来过的人',
       'server.cpu': 'CPU', 'server.mem': '内存', 'server.disk': '磁盘',
@@ -220,6 +240,7 @@ window.MUJIU = (function () {
       'asst.ph': '输入问题，或点下面的问题…', 'asst.send': '发送',
       'asst.q1': '你是谁？', 'asst.q2': '这个站怎么搭的？', 'asst.q3': '有哪些项目？',
       'asst.q4': '最近更新了什么？', 'asst.q5': '服务器什么配置？', 'asst.q6': '怎么联系你？',
+      'asst.q7': '他最近在做什么？', 'asst.q8': '专注小蛙是什么？',
       'asst.thinking': '正在想…',
       'asst.error': '连不上了，稍后再试；也可以直接发邮件 inbox@mujiu.net',
       'asst.noscript': '站内小助手需要 JavaScript 才能用；想直接联系请往下看页面底部的邮箱。',
@@ -228,7 +249,7 @@ window.MUJIU = (function () {
       'ct.h3': '聊聊想法？', 'ct.p': '网络服务、小工具、随便什么…… 欢迎来信交流。',
       'ct.cta': '✉ 写封邮件', 'ct.mailbox': '樊旭阳 的信箱',
       'foot.easter': '试试键盘彩蛋：↑↑↓↓←→←→BA',
-      'foot.ver': 'v5.4', 'foot.updated': '更新于',
+      'foot.ver': 'v5.5', 'foot.updated': '更新于',
       'unit.people': '人', 'unit.req': '次', 'unit.day': '天', 'unit.hour': '小时', 'unit.up': '已运行',
       'toast.theme': '主题：{name}',
       'toast.theme.sync': '主题：{name} · 已同步全站',
@@ -306,8 +327,9 @@ window.MUJIU = (function () {
       'meta.title': 'Fan Xuyang · Personal Homepage',
       'meta.desc': "Fan Xuyang's personal homepage: education, projects, changelog and live server status.",
       'brand.sub': 'personal homepage',
-      'nav.main': 'Main', 'nav.games': 'Games', 'nav.ask': 'Guestbook', 'nav.tools': 'Tools', 'nav.menu': 'Menu',
-      'toc.education': 'Education', 'toc.stack': "How it's built", 'toc.projects': 'Projects', 'toc.changelog': 'Changelog',
+      'noscript': 'The scroll reveals and the dashboard need JavaScript; everything is readable without it.',
+      'nav.main': 'Main', 'nav.games': 'Games', 'nav.guwen': 'Guwen', 'nav.ask': 'Guestbook', 'nav.tools': 'Tools', 'nav.menu': 'Menu',
+      'toc.education': 'Education', 'toc.stack': "How it's built", 'toc.projects': 'Projects', 'toc.explore': 'Exploring', 'toc.changelog': 'Changelog',
       'toc.server': 'Server', 'toc.assistant': 'Assistant', 'toc.contact': 'Contact',
       'lang.btn': '中文', 'lang.aria': '切换到中文',
       'hero.kicker': '// about me',
@@ -316,17 +338,17 @@ window.MUJIU = (function () {
       'hero.role': 'CS student · building small sites',
       'hero.motto': 'To see the world, things dangerous to come to, to see behind walls, to draw closer, to find each other and to feel. That is the purpose of life.',
       'hero.mottoBy': '— The Secret Life of Walter Mitty',
-      'hero.about': 'I am a computer science student who enjoys building fun network services and tinkering with small sites.',
+      'hero.about': 'I study computer science, with an interest in AI, interaction design and indie games - the habit is to turn an idea into something clickable first.',
       'hero.chip1': '🎓 Undergraduate',
-      'hero.chip2': '🏫 Tianjin University (TJU) & The Hong Kong Polytechnic University (PolyU)',
+      'hero.chip2': '🏫 TJU-PolyU Shenzhen Future Technology School',
       'hero.cta1': '✉ Email Fan Xuyang',
       'stat.site': 'site stats', 'stat.subsites': 'sub-sites', 'stat.games': 'mini-games', 'stat.themes': 'themes',
       'stat.now': 'right now',
-      'hero.nowlines': 'Building small sites｜Writing network services｜Maintaining mujiu.net',
+      'hero.nowlines': 'Writing an EEG game｜Building small sites｜Maintaining mujiu.net',
       'stat.mail': 'email', 'stat.mailhint': 'click to write',
       'edu.title': 'Education', 'edu.sub': 'education',
       'edu.h3': 'Computer Science · Undergraduate',
-      'edu.desc': 'Tianjin University (TJU) & The Hong Kong Polytechnic University (PolyU)',
+      'edu.desc': 'TJU-PolyU Shenzhen Future Technology School - a mainland-Hong Kong joint programme',
       'edu.tag1': 'Computer Science', 'edu.tag2': 'Undergraduate',
       'stack.title': 'How this site is built', 'stack.sub': 'how this site is built',
       'stack.front': 'Frontend', 'stack.front.list': 'the page itself',
@@ -339,13 +361,32 @@ window.MUJIU = (function () {
       'stack.o1': 'Debian 12', 'stack.o2': 'nginx 1.22', 'stack.o3': 'Cloudflare', 'stack.o4': 'rsync deploy', 'stack.o5': 'certbot', 'stack.o6': 'fail2ban',
       'stack.ops.desc': 'One VPS runs every site: certificates renew automatically, Cloudflare sits in front, and a local edit goes live with one command.',
       'proj.title': 'Projects', 'proj.sub': 'projects',
-      'proj.1.h': 'Interactive terminal homepage', 'proj.1.p': 'A terminal-style interactive homepage that links out to every sibling site.',
-      'proj.2.h': 'Anonymous guestbook', 'proj.2.p': 'A public anonymous guestbook where every message is visible to everyone.',
-      'proj.3.h': 'Game center', 'proj.3.p': 'A collection of small browser games — click in and play.',
-      'proj.1.t1': 'React', 'proj.1.t2': 'terminal style',
-      'proj.2.t1': 'guestbook', 'proj.2.t2': 'public',
-      'proj.3.t1': 'casual', 'proj.3.t2': 'online',
+      'proj.1.h': 'Focus Frog · Dream Pond', 'proj.1.p': 'An EEG-feedback game made with classmates: focus turns into the frog charge and jump. An experimental prototype, not a medical product.',
+      'proj.2.h': 'Guwen', 'proj.2.p': 'Search classical Chinese texts, find where a line comes from, then read on through the context.',
+      'proj.3.h': 'LAWFORGE', 'proj.3.p': 'A rules-built dungeon: decide how the world runs, then solve the dungeon those rules generate. Early prototype, no public demo.',
+      'proj.4.h': 'Guanwei', 'proj.4.p': 'An exploration site built around traditional Chinese medicine, pairing knowledge, an interactive body model and AI explanation. In development, no public entry yet.',
+      'proj.5.h': 'Interactive terminal homepage', 'proj.5.p': 'A terminal-style interactive homepage that links out to every sibling site.',
+      'proj.6.h': 'Game center', 'proj.6.p': 'A collection of small browser games - click in and play.',
+      'proj.1.t1': 'EEG feedback', 'proj.1.t2': 'team project',
+      'proj.2.t1': 'classics search', 'proj.2.t2': 'reading',
+      'proj.3.t1': 'indie game', 'proj.3.t2': 'rule-building',
+      'proj.3.mini': 'early prototype · no public build', 'proj.4.mini': 'in development · no public entry',
+      'proj.4.t1': 'TCM knowledge', 'proj.4.t2': 'interactive',
+      'proj.5.t1': 'React', 'proj.5.t2': 'terminal style',
+      'proj.6.t1': 'casual', 'proj.6.t2': 'online',
+      'proj.more': 'Other sub-sites',
+      'proj.more.1': 'Guestbook · public', 'proj.more.2': 'Zhishi · party-class drills',
+      'proj.more.3': 'Beiyang · revision handbook', 'proj.more.4': 'Toolbox',
+      'explore.title': 'Exploring', 'explore.sub': 'exploring',
+      'explore.1.h': 'Local models', 'explore.1.p': 'Local models on a Mac: quantisation, context and load parameters. Not a replacement for the cloud - just the running environment in my own hands.',
+      'explore.2.h': 'ESP32 and a small screen', 'explore.2.p': 'Moving from pages and software onto real hardware: pick a board worth reusing, add a small colour display, start from the smallest loop that lights up.',
+      'explore.3.h': 'AI persona', 'explore.3.p': 'The assistant at the bottom of this page. Persona, public background and answer limits are written separately; when it does not know, it says so.',
+      'explore.1.t1': 'quantisation', 'explore.1.t2': 'local inference',
+      'explore.2.t1': 'embedded', 'explore.2.t2': 'picking parts',
+      'explore.3.t1': 'persona', 'explore.3.t2': 'knowledge base',
       'log.title': 'Changelog', 'log.sub': 'changelog · including build notes from 08-25 onward',
+      'log.14.t': 'A new batch of content: projects from three to six',
+      'log.14.p': 'The projects section gained Focus Frog, Guwen, LAWFORGE and Guanwei - four things still growing. A new section, Exploring, holds local models, the ESP32 detour and this assistant itself. The school line now reads TJU-PolyU Shenzhen Future Technology School, a mainland-Hong Kong joint programme; naming two universities separately was not accurate. Three fixes along the way: the phone top bar was breaking into vertical characters, the footer printed mujiu.net twice, and the version fallback still said v5.2. Sub-site count went from 3 to 5.',
       'log.7.t': 'A web workbench on the server',
       'log.7.p': 'DeepSeek Harness now has a browser front end at dsh.mujiu.net: the agent that used to need a terminal can be picked up from any browser. nginx reverse proxy, its own certificate, token auth and a systemd unit keep it in place. The install was OOM-killed once on the 2 GB box; a 2 GB swap file is what finally made it stay up.',
       'log.8.t': 'Two party-class study sites',
@@ -391,7 +432,7 @@ window.MUJIU = (function () {
       'log.1k.t': 'Starting from a bare server',
       'log.1k.p': 'Bought the domain and rented a small Hong Kong box (2 cores / 2 GB), cleared out the previous tenant\u2019s containers and old services, set up swap and a firewall. The rule settled that day still holds: the main domain is the shopfront, subdomains hold the experiments, and private tools never get a DNS record.',
       'log.note': 'The earliest entries were reconstructed from the build notes of those days; from 08-26 on, the server access logs back them up.',
-      'log.legend': 'Version numbers v1.0 → v5.4 group the big rewrites — not every commit gets a number.',
+      'log.legend': 'Version numbers v1.0 → v5.5 group the big rewrites - not every commit gets a number.',
       'server.title': 'Server dashboard', 'server.sub': 'live · refreshed every 5s',
       'server.visitors': 'visitors', 'server.visitors.sub': 'unique in the last 60s',
       'server.cpu': 'CPU', 'server.mem': 'memory', 'server.disk': 'disk',
@@ -405,6 +446,7 @@ window.MUJIU = (function () {
       'asst.ph': 'Type a question, or pick one below…', 'asst.send': 'Send',
       'asst.q1': 'Who are you?', 'asst.q2': 'How was this site built?', 'asst.q3': 'What projects are there?',
       'asst.q4': 'What is new?', 'asst.q5': 'What is the server like?', 'asst.q6': 'How can I reach you?',
+      'asst.q7': 'What is he working on?', 'asst.q8': 'What is Focus Frog?',
       'asst.thinking': 'Thinking…',
       'asst.error': 'Cannot reach it right now — try again later, or just email inbox@mujiu.net',
       'asst.noscript': 'The in-page assistant needs JavaScript; for a direct reply see the email address at the bottom of the page.',
@@ -413,7 +455,7 @@ window.MUJIU = (function () {
       'ct.h3': 'Got an idea?', 'ct.p': 'Network services, small tools, anything — feel free to write.',
       'ct.cta': '✉ Write an email', 'ct.mailbox': "Fan Xuyang's inbox",
       'foot.easter': 'Keyboard easter egg: ↑↑↓↓←→←→BA',
-      'foot.ver': 'v5.4', 'foot.updated': 'updated',
+      'foot.ver': 'v5.5', 'foot.updated': 'updated',
       'unit.people': 'online', 'unit.req': 'req', 'unit.day': 'd', 'unit.hour': 'h', 'unit.up': 'up',
       'toast.theme': 'Theme: {name}',
       'toast.theme.sync': 'Theme: {name} · synced everywhere',
@@ -1156,6 +1198,31 @@ window.MUJIU = (function () {
     .lb-prev { left: 8px; }
     .lb-next { right: 8px; }
   }
+  /* 不能点的项目卡，状态说明用弱色 */
+  .proj-card:not(a) .mini { color: var(--text-300); }
+
+  /* chip 做成链接（站群小入口） */
+  .chips a.chip { text-decoration: none; transition: border-color .2s, color .2s; }
+  .chips a.chip:hover { border-color: var(--primary); color: var(--text-100); }
+
+  /* ===== 手机端顶栏（≤640px）：以前方向开关被挤成竖排单字，这里改成两行 ===== */
+  @media (max-width: 640px) {
+    .menubar { padding: 10px 14px; gap: 8px; }
+    .menubar .brand { padding-right: 48px; }
+    .menubar .brand .t b { font-size: 14px; }
+    .menubar .brand .t span { font-size: 10px; }
+    .menubar .right {
+      order: 3; flex: 0 0 100%; width: 100%;
+      justify-content: space-between; gap: 6px; flex-wrap: wrap; row-gap: 8px;
+    }
+    .mode-switch { order: 0; flex: 0 0 auto; }
+    .mode-switch button { white-space: nowrap; font-size: 11px; padding: 5px 8px; }
+    .lang-btn { padding: 6px 9px; }
+    .theme-picker { flex: 0 0 auto; flex-wrap: nowrap; gap: 5px; }
+    .theme-dot { width: 17px; height: 17px; }
+    .burger { position: absolute; top: 10px; right: 14px; display: grid; place-items: center; }
+    .navwrap { order: 4; flex: 0 0 100%; }
+  }
 </style>
 <noscript><style>
   /* 关掉 JavaScript 时：入场动画直接放开，正文全部可读（否则 .reveal 永远 opacity:0） */
@@ -1243,6 +1310,7 @@ window.MUJIU = (function () {
         <a href="#life" data-i18n="toc.life" data-mode="life">生活</a>
         <a href="#stack" data-i18n="toc.stack" data-mode="tech">建站</a>
         <a href="#projects" data-i18n="toc.projects" data-mode="tech">项目</a>
+        <a href="#explore" data-i18n="toc.explore" data-mode="tech">探索</a>
         <a href="#changelog" data-i18n="toc.changelog" data-mode="tech">日志</a>
         <a href="#server" data-i18n="toc.server" data-mode="tech">状态</a>
         <a href="#assistant" data-i18n="toc.assistant">小助手</a>
@@ -1251,6 +1319,7 @@ window.MUJIU = (function () {
       <nav class="topnav" aria-label="子站">
         <a href="https://mujiu.net" data-i18n="nav.main">主站</a>
         <a href="https://game.mujiu.net" data-i18n="nav.games">小游戏</a>
+        <a href="https://guwen.mujiu.net" data-i18n="nav.guwen">古卷</a>
         <a href="./tools.html" data-i18n="nav.tools">工具</a>
         <a href="https://ask.mujiu.net" data-i18n="nav.ask">留言箱</a>
       </nav>
@@ -1270,11 +1339,11 @@ window.MUJIU = (function () {
         <span class="by" data-i18n="hero.mottoBy">——《白日梦想家》</span>
       </p>
       <p class="about-txt" data-i18n-html="hero.about">
-        我是一名计算机专业学生，喜欢构建各种有趣的网络服务，顺手搭了一堆小站。
+        我是一名计算机专业学生，兴趣在 AI、交互设计和独立游戏，习惯先把想法做成能点开的东西。
       </p>
       <div class="chips">
         <span class="chip" data-i18n="hero.chip1">🎓 本科在读</span>
-        <span class="chip" data-i18n="hero.chip2">🏫 天津大学（TJU）& 香港理工大学（PolyU）</span>
+        <span class="chip" data-i18n="hero.chip2">🏫 天津大学香港理工大学深圳未来技术学院</span>
         <span class="chip">💌 inbox@mujiu.net</span>
       </div>
       <div class="cta">
@@ -1287,14 +1356,14 @@ window.MUJIU = (function () {
       <div class="stat-card">
         <div class="label" data-i18n="stat.site">site stats</div>
         <div class="stats">
-          <div class="stat"><b class="cnt" data-to="3">0</b><span data-i18n="stat.subsites">子站点</span></div>
+          <div class="stat"><b class="cnt" data-to="5">0</b><span data-i18n="stat.subsites">子站点</span></div>
           <div class="stat"><b class="cnt" data-to="8">0</b><span data-i18n="stat.games">小游戏</span></div>
           <div class="stat"><b class="cnt" data-to="6">0</b><span data-i18n="stat.themes">主题</span></div>
         </div>
       </div>
       <div class="stat-card">
         <div class="label" data-i18n="stat.now">现在在做什么</div>
-        <div class="now-line" id="nowLine" data-lines="在搭子站｜在写网络服务｜在维护 mujiu.net"></div>
+        <div class="now-line" id="nowLine" data-lines="在写脑电游戏｜在搭子站｜在维护 mujiu.net">在写脑电游戏</div>
       </div>
       <div class="stat-card">
         <div class="label" data-i18n="stat.mail">邮箱</div>
@@ -1311,7 +1380,7 @@ window.MUJIU = (function () {
         <div class="ic">🎓</div>
         <h3 data-i18n="edu.h3">计算机科学与技术 · 本科在读</h3>
         <span class="date">2026 ~ 2030</span>
-        <p data-i18n="edu.desc">天津大学（TJU）& 香港理工大学（PolyU）</p>
+        <p data-i18n="edu.desc">天津大学香港理工大学深圳未来技术学院 · 内地与港澳合作办学</p>
         <div class="tags"><span class="tag" data-i18n="edu.tag1">计算机科学与技术</span><span class="tag" data-i18n="edu.tag2">本科在读</span></div>
       </div>
     </div>
@@ -1350,7 +1419,7 @@ window.MUJIU = (function () {
           <p style="margin-top:6px" data-i18n="life.ph.desc">用手机拍。</p>
         </div>
         <div class="skill-group">
-          <span class="gl" data-i18n="life.k.bike">骑行</span>
+          <span class="gl" data-i18n="life.k.bike" style="display:block;margin-top:8px">骑行</span>
           <p data-i18n="life.bike.desc">骑共享单车逛城市，不追求速度和装备。</p>
         </div>
       </div>
@@ -1518,34 +1587,94 @@ window.MUJIU = (function () {
     </div>
   </section>
 
-  <!-- 项目（整卡是链接：可右键/中键新标签打开，也能用键盘 Tab 到） -->
+  <!-- 项目：前四个是还在长的东西，后两个是已经上线的子站 -->
   <section id="projects" data-mode="tech">
     <div class="sec-head"><span class="arrow">▸</span><span class="title" data-i18n="proj.title">作品 / 项目</span><span class="sub" data-i18n="proj.sub">projects</span></div>
     <div class="grid m3">
+      <a class="card proj-card reveal" href="https://github.com/mujiu07/eeg-focus" target="_blank" rel="noopener">
+        <div class="ic">🐸</div>
+        <span class="num">01</span>
+        <h3 data-i18n="proj.1.h">专注小蛙 · 梦境池塘</h3>
+        <p data-i18n="proj.1.p">和同学一起做的脑电反馈小游戏：把专注状态变成小蛙的蓄力与跳跃。实验性原型，不是医疗产品。</p>
+        <span class="mini">mujiu07/eeg-focus ↗</span>
+        <div class="tags"><span class="tag" data-i18n="proj.1.t1">脑电反馈</span><span class="tag" data-i18n="proj.1.t2">团队项目</span></div>
+      </a>
+      <a class="card proj-card reveal" href="https://guwen.mujiu.net" target="_blank" rel="noopener">
+        <div class="ic">📜</div>
+        <span class="num">02</span>
+        <h3 data-i18n="proj.2.h">古卷</h3>
+        <p data-i18n="proj.2.p">古籍原文检索与阅读，按关键词找到出处，再顺着上下文往下读。</p>
+        <span class="mini">guwen.mujiu.net ↗</span>
+        <div class="tags"><span class="tag" data-i18n="proj.2.t1">古籍检索</span><span class="tag" data-i18n="proj.2.t2">阅读</span></div>
+      </a>
+      <div class="card proj-card reveal">
+        <div class="ic">⚖️</div>
+        <span class="num">03</span>
+        <h3 data-i18n="proj.3.h">铸律 LAWFORGE</h3>
+        <p data-i18n="proj.3.p">规则构筑地牢：先定世界怎么运转，再进由这些规则生成的地牢里解谜。早期原型，没有公开试玩。</p>
+        <span class="mini" data-i18n="proj.3.mini">早期原型 · 未公开</span>
+        <div class="tags"><span class="tag" data-i18n="proj.3.t1">独立游戏</span><span class="tag" data-i18n="proj.3.t2">规则构筑</span></div>
+      </div>
+      <div class="card proj-card reveal">
+        <div class="ic">🔭</div>
+        <span class="num">04</span>
+        <h3 data-i18n="proj.4.h">观微</h3>
+        <p data-i18n="proj.4.p">以中医药知识为主线的探索型站点，把知识、可交互的人体模型和 AI 解释放在一起。开发中，暂无公开入口。</p>
+        <span class="mini" data-i18n="proj.4.mini">开发中 · 未公开</span>
+        <div class="tags"><span class="tag" data-i18n="proj.4.t1">中医药知识</span><span class="tag" data-i18n="proj.4.t2">交互探索</span></div>
+      </div>
       <a class="card proj-card reveal" href="https://mujiu.net" target="_blank" rel="noopener">
         <div class="ic">🖥️</div>
-        <span class="num">01</span>
-        <h3 data-i18n="proj.1.h">交互式终端主页</h3>
-        <p data-i18n="proj.1.p">用命令行风格打造的交互式终端主页，统领各子站点入口。</p>
+        <span class="num">05</span>
+        <h3 data-i18n="proj.5.h">交互式终端主页</h3>
+        <p data-i18n="proj.5.p">用命令行风格打造的交互式终端主页，统领各子站点入口。</p>
         <span class="mini">mujiu.net ↗</span>
-        <div class="tags"><span class="tag" data-i18n="proj.1.t1">React</span><span class="tag" data-i18n="proj.1.t2">终端风格</span></div>
-      </a>
-      <a class="card proj-card reveal" href="https://ask.mujiu.net" target="_blank" rel="noopener">
-        <div class="ic">📮</div>
-        <span class="num">02</span>
-        <h3 data-i18n="proj.2.h">匿名留言箱</h3>
-        <p data-i18n="proj.2.p">公开匿名留言箱，所有留言公开可见。</p>
-        <span class="mini">ask.mujiu.net ↗</span>
-        <div class="tags"><span class="tag" data-i18n="proj.2.t1">留言箱</span><span class="tag" data-i18n="proj.2.t2">公开</span></div>
+        <div class="tags"><span class="tag" data-i18n="proj.5.t1">React</span><span class="tag" data-i18n="proj.5.t2">终端风格</span></div>
       </a>
       <a class="card proj-card reveal" href="https://game.mujiu.net" target="_blank" rel="noopener">
         <div class="ic">🎮</div>
-        <span class="num">03</span>
-        <h3 data-i18n="proj.3.h">游戏中心</h3>
-        <p data-i18n="proj.3.p">在线小游戏合集，点进去就能把玩。</p>
+        <span class="num">06</span>
+        <h3 data-i18n="proj.6.h">游戏中心</h3>
+        <p data-i18n="proj.6.p">在线小游戏合集，点进去就能把玩。</p>
         <span class="mini">game.mujiu.net ↗</span>
-        <div class="tags"><span class="tag" data-i18n="proj.3.t1">休闲</span><span class="tag" data-i18n="proj.3.t2">在线</span></div>
+        <div class="tags"><span class="tag" data-i18n="proj.6.t1">休闲</span><span class="tag" data-i18n="proj.6.t2">在线</span></div>
       </a>
+    </div>
+    <div class="card reveal" style="margin-top:18px">
+      <div class="skill-group">
+        <span class="gl" data-i18n="proj.more">其他子站</span>
+        <div class="chips tight">
+          <a class="chip" href="https://ask.mujiu.net" data-i18n="proj.more.1">留言箱 · 公开</a>
+          <a class="chip" href="https://study.mujiu.net" data-i18n="proj.more.2">知史 · 党课刷题</a>
+          <a class="chip" href="https://learn.mujiu.net" data-i18n="proj.more.3">北洋研习 · 复习手册</a>
+          <a class="chip" href="./tools.html" data-i18n="proj.more.4">工具盒</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 在探索：不承诺结果，只说在折腾什么 -->
+  <section id="explore" data-mode="tech">
+    <div class="sec-head"><span class="arrow">▸</span><span class="title" data-i18n="explore.title">在探索</span><span class="sub" data-i18n="explore.sub">exploring</span></div>
+    <div class="grid m3">
+      <div class="card reveal">
+        <div class="ic">🧠</div>
+        <h3 data-i18n="explore.1.h">本地大模型</h3>
+        <p data-i18n="explore.1.p">在 Mac 上跑本地模型，调量化、上下文和加载参数。不指望它替代云端，只想把运行环境留在自己手里。</p>
+        <div class="tags"><span class="tag" data-i18n="explore.1.t1">量化</span><span class="tag" data-i18n="explore.1.t2">本地推理</span></div>
+      </div>
+      <div class="card reveal">
+        <div class="ic">🔌</div>
+        <h3 data-i18n="explore.2.h">ESP32 与小彩屏</h3>
+        <p data-i18n="explore.2.p">想把网页和软件里的东西挪到实体设备上：先挑一块能长期复用的开发板，配一块小彩屏，从最小闭环点亮开始。</p>
+        <div class="tags"><span class="tag" data-i18n="explore.2.t1">嵌入式</span><span class="tag" data-i18n="explore.2.t2">选型</span></div>
+      </div>
+      <div class="card reveal">
+        <div class="ic">🎭</div>
+        <h3 data-i18n="explore.3.h">AI 分身</h3>
+        <p data-i18n="explore.3.p">就是这页底下那个小助手。人格、可公开的背景、回答边界分开写，不知道的事让它直说不知道。</p>
+        <div class="tags"><span class="tag" data-i18n="explore.3.t1">人设</span><span class="tag" data-i18n="explore.3.t2">知识库</span></div>
+      </div>
     </div>
   </section>
 
@@ -1554,6 +1683,11 @@ window.MUJIU = (function () {
     <div class="sec-head"><span class="arrow">▸</span><span class="title" data-i18n="log.title">更新日志</span><span class="sub" data-i18n="log.sub">changelog · 含 08-25 起的建站记录</span></div>
     <div class="card reveal">
       <div class="timeline">
+        <div class="tl">
+          <span class="d">2026-12-02</span>
+          <h4><span data-i18n="log.14.t">主页换了批内容：项目从三个到六个</span><span class="v">v5.5</span></h4>
+          <p data-i18n="log.14.p">作品区补上专注小蛙、古卷、铸律和观微，四个都是还在长的东西；另开一节「在探索」，放本地大模型、ESP32 和这个小助手自己。同时把学院改成完整说法「天津大学香港理工大学深圳未来技术学院（内地与港澳合作办学）」——之前写成两所学校，不准确。顺手修了三处：手机上顶栏被挤成竖排单字、页脚把域名写了两遍、页脚版本号的兜底值还停在 v5.2。子站计数从 3 改成 5。</p>
+        </div>
         <div class="tl">
           <span class="d">2026-11-21</span>
           <h4><span data-i18n="log.13.t">手机锁屏上能看到任务进展</span><span class="v">v5.4</span></h4>
@@ -1719,6 +1853,8 @@ window.MUJIU = (function () {
           <button class="chip" type="button" data-q="q4" data-i18n="asst.q4">最近更新了什么？</button>
           <button class="chip" type="button" data-q="q5" data-i18n="asst.q5">服务器什么配置？</button>
           <button class="chip" type="button" data-q="q6" data-i18n="asst.q6">怎么联系你？</button>
+          <button class="chip" type="button" data-q="q7" data-i18n="asst.q7">他最近在做什么？</button>
+          <button class="chip" type="button" data-q="q8" data-i18n="asst.q8">专注小蛙是什么？</button>
         </div>
         <div class="ask">
           <input id="asstInput" type="text" autocomplete="off" data-i18n-ph="asst.ph" placeholder="输入问题，或点下面的问题…" aria-label="向站内小助手提问" />
@@ -1761,8 +1897,8 @@ window.MUJIU = (function () {
   </section>
 
   <footer>
-    <div>© <span id="year"></span> <span class="nb">樊旭阳</span> · <span class="g">mujiu.net</span> · <a href="https://mujiu.net" target="_blank" rel="noopener">mujiu.net</a></div>
-    <div style="margin-top:6px"><span class="ver" data-i18n="foot.ver">v5.2</span> · <span data-i18n="foot.updated">更新于</span> 2026-11-21</div>
+    <div>© <span id="year">2026</span> <span class="nb">樊旭阳</span> · <a class="g" href="https://mujiu.net" target="_blank" rel="noopener">mujiu.net</a></div>
+    <div style="margin-top:6px"><span class="ver" data-i18n="foot.ver">v5.5</span> · <span data-i18n="foot.updated">更新于</span> 2026-12-02</div>
     <div style="margin-top:6px" data-i18n="foot.easter">试试键盘彩蛋：↑↑↓↓←→←→BA</div>
   </footer>
 </div>
