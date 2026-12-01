@@ -160,7 +160,21 @@ window.MUJIU = (function () {
       'proj.1.t1': 'React', 'proj.1.t2': '终端风格',
       'proj.2.t1': '留言箱', 'proj.2.t2': '公开',
       'proj.3.t1': '休闲', 'proj.3.t2': '在线',
-      'log.title': '更新日志', 'log.sub': 'changelog · 含服务器日志里的更早记录',
+      'log.title': '更新日志', 'log.sub': 'changelog · 含 08-25 起的建站记录',
+      'log.7.t': '服务器上多了个网页工作台',
+      'log.7.p': '把 DeepSeek Harness 的网页版挂到了 dsh.mujiu.net：以前只能开终端用的 agent，现在浏览器打开就能接着干活；nginx 反代、独立证书、口令鉴权和 systemd 守护一样没少。装的时候 2G 内存被 OOM 杀过一次，补了 2G swap 才稳住。',
+      'log.8.t': '两个党课学习站上线',
+      'log.8.p': 'study.mujiu.net「知史」收了 400 道题、每题带解析，可以按「全部题目 / 我的错题 / 已收藏 / 原题辨析」筛；learn.mujiu.net「北洋研习」把第九十期复习手册拆成提纲、六类题型攻略、选择与填空自测、简答闪卡、往年真题和 57 页全文，配 109 道自测题和原版 PDF。两个站的进度都只存在浏览器里，不往服务器传；发布也换了做法：每次构建放进 releases/，current 是软链，回滚只换一个链接。',
+      'log.9.t': '古籍站：检索提速 + 名句出处卡',
+      'log.9.p': 'guwen 现在收了 15,694 部书、2,065 万段、约 16.7 亿字。这轮主要在修检索：「天下」这种几十万处的词，原来得把整个命中集排一遍，实测 58 秒以上、超过 nginx 的 60 秒上限，直接 504；现在只取当前页需要的行，基本秒开，翻到很深的页码也不用逐行走一遍。另加了一张出处卡：贴一句名句，先报作者、篇目和第几段；字句和库里版本不一致时，会把不同的字标出来，免得把误引当成原文。',
+      'log.10.t': '古籍站上线（「古卷」）',
+      'log.10.p': '新子站 guwen.mujiu.net：把殆知阁古代文献那套语料放进 SQLite，用来查原文、核出处；首页直接写着收了多少部书、多少段、多少字。这是继留言箱之后第二个跑 PHP 的子站。',
+      'log.11.t': '网页工作台开始迁就手机',
+      'log.11.p': '把 dsh.mujiu.net 上那个 DeepSeek Harness 工作台往手机上挪了一轮：竖屏时对话上方那行标题被挤得只剩半截，小屏竖屏干脆藏掉；横屏时右侧栏不再整屏盖住对话，改成右侧 40%、聊天占其余的分栏，开关时聊天跟着收窄，正在打字的一侧亮、另一侧压暗，键盘把页面上顶时右栏钉住不动；从屏幕左右边缘往中间划，就能拉出两侧栏。输入框会自己挪到键盘上方（竖屏停在窗口 62%、横屏 42%），转屏后整页复位，不再留半屏空白。打开旧会话时首屏只取最近一轮，最长的会话从 3.03 MB 降到 0.62 MB；会话右上角还多了个小胶囊，这轮用了多少、余额还剩多少，一眼能看到。这些都是挂在网页客户端上的小插件，不想要哪一项，单独关掉就行。',
+      'log.13.t': '手机锁屏上能看到任务进展',
+      'log.13.p': '工作台现在可以装到手机主屏幕上，点一次「开启锁屏通知」，之后每轮任务开始、调用工具、结束都会推到通知栏和锁屏：同一轮只占一条通知，新的进展就地把旧的替换掉，不在通知中心堆一列；进度推送默认不出声，只有任务结束才提醒一次。服务端用 VAPID 签名，订阅接口要带页面里注入的令牌，密钥和订阅都只存在服务器上。已知 iOS 偶尔会把同一条进展先后显示两次、相隔二十秒左右，是系统合并通知的时机问题，暂时没找到绕开的办法。',
+      'log.12.t': '右侧栏能翻服务器的文件了',
+      'log.12.p': '工作台的右侧栏原来只能看当前工作区的文件，这轮多了一个「服务器文件」页：路径框里输绝对路径，/etc/nginx、/var/log/nginx 这类工作区外的目录也能进；上一级、主目录、隐藏文件开关、重新读取都在顶上，任何文件预览的头部还多了「所在目录」，一步跳回它所在的文件夹。目录列表走新加的 /x/server-files，和取文件一样要过登录校验，只返回名称、类型、大小，只读，不能改名和上传，单层最多 2000 项。顺手把能打开的类型补齐了：音频 mp3/wav/ogg/m4a/flac、视频 mp4/webm/mov、字体 ttf/otf/woff2，都能在右侧栏里直接看或听。',
       'log.4.t': '双语切换 + 站内小助手 + 分享卡片',
       'log.4.p': '整页中英双语可切换；新增站内小助手；补齐 SEO / 分享卡片 / favicon；顶栏改为吸顶并高亮当前板块；关掉 JavaScript 也能正常阅读。',
       'log.6.t': '方向分流门 + 生活向 + 照片墙',
@@ -179,10 +193,20 @@ window.MUJIU = (function () {
       'log.1d.p': '离线缓存、自托管字体与深色主题 manifest，去掉境外字体 CDN 依赖。',
       'log.1e.t': '日志里最忙的一天',
       'log.1e.p': '单日 17,537 次请求 —— 其中 12,000 次来自某个用 curl 的爬虫，真实访客远没有这么多。',
-      'log.1f.t': '第一次留下访问日志',
-      'log.1f.p': '15:49 记录到第一条请求；小游戏站的 2048 与贪吃蛇当天就有人玩，那会儿贪吃蛇还会返回 500。',
-      'log.note': '再往前的日子没有留下访问记录，08-26 是日志里最早的一天；上面这些日期来自提交记录与服务器日志。',
-      'log.legend': '版本号 v1.0 → v4.2 是按几次大改归纳的，不是每次提交都编号。',
+      'log.1f.t': '终端主页第一次上线',
+      'log.1f.p': '挑了一个开源的终端风主页，换掉里面的个人信息、教育经历与项目清单，打包推上服务器；15:49 服务器留下第一条访问记录。',
+      'log.1g.t': '小游戏计分返工',
+      'log.1g.p': '把井字棋和扫雷的计分从含糊的「best」改成看得懂的赢局数；顺手修掉主站 help 列表里重复的命令。',
+      'log.1h.t': '匿名提问箱上线',
+      'log.1h.p': '「ask」子站上线：不用登录，所有提问与回复都公开。为了它第一次在这台服务器上装 PHP，走的是单文件程序加 SQLite 的路子，并给子域名签了 HTTPS 证书。',
+      'log.1i.t': '定下提问箱的方案',
+      'log.1i.p': '定下「ask」子站要做什么：匿名提问、全部公开。这天只把做法想清楚，没有动服务器。',
+      'log.1j.t': '游戏站开张',
+      'log.1j.p': '主站终于能从外网打开（中间隔着 DNS 与 CDN 缓存，图标和标题改了迟迟不生效）；同一天开了游戏子站，收了八款单文件小游戏，目录页也做成终端样式。',
+      'log.1k.t': '从一台空服务器开始',
+      'log.1k.p': '买下域名、租了一台香港的小服务器（2 核 2G），清掉前一位租客留下的容器与旧服务，配好交换分区和防火墙；那天定下的原则用到现在：主域名撑门面，子域名放玩具，私密工具不解析域名。',
+      'log.note': '08-25 起这几条整理自当时的建站记录，08-26 起另有服务器访问日志佐证。',
+      'log.legend': '版本号 v1.0 → v5.4 是按几次大改归纳的，不是每次提交都编号。',
       'server.title': '服务器仪表盘', 'server.sub': 'live · 每 5 秒刷新',
       'server.visitors': '在线访客', 'server.visitors.sub': '最近 60 秒内来过的人',
       'server.cpu': 'CPU', 'server.mem': '内存', 'server.disk': '磁盘',
@@ -204,7 +228,7 @@ window.MUJIU = (function () {
       'ct.h3': '聊聊想法？', 'ct.p': '网络服务、小工具、随便什么…… 欢迎来信交流。',
       'ct.cta': '✉ 写封邮件', 'ct.mailbox': '樊旭阳 的信箱',
       'foot.easter': '试试键盘彩蛋：↑↑↓↓←→←→BA',
-      'foot.ver': 'v4.2', 'foot.updated': '更新于',
+      'foot.ver': 'v5.4', 'foot.updated': '更新于',
       'unit.people': '人', 'unit.req': '次', 'unit.day': '天', 'unit.hour': '小时', 'unit.up': '已运行',
       'toast.theme': '主题：{name}',
       'toast.theme.sync': '主题：{name} · 已同步全站',
@@ -321,7 +345,21 @@ window.MUJIU = (function () {
       'proj.1.t1': 'React', 'proj.1.t2': 'terminal style',
       'proj.2.t1': 'guestbook', 'proj.2.t2': 'public',
       'proj.3.t1': 'casual', 'proj.3.t2': 'online',
-      'log.title': 'Changelog', 'log.sub': 'changelog · including earlier entries from the server logs',
+      'log.title': 'Changelog', 'log.sub': 'changelog · including build notes from 08-25 onward',
+      'log.7.t': 'A web workbench on the server',
+      'log.7.p': 'DeepSeek Harness now has a browser front end at dsh.mujiu.net: the agent that used to need a terminal can be picked up from any browser. nginx reverse proxy, its own certificate, token auth and a systemd unit keep it in place. The install was OOM-killed once on the 2 GB box; a 2 GB swap file is what finally made it stay up.',
+      'log.8.t': 'Two party-class study sites',
+      'log.8.p': 'study.mujiu.net (知史) holds 400 questions, each with an explanation, filtered by all / wrong / saved / flagged-original; learn.mujiu.net (北洋研习) breaks the 90th-edition handbook into an outline, guides for the six question types, multiple-choice and fill-in self-tests, short-answer cards, past papers and the full 57 pages, with 109 practice questions and the original PDF. Progress on both sites lives in the browser only and is never sent to the server. Releases changed as well: every build lands in releases/ and current is a symlink, so a rollback is one link swap.',
+      'log.9.t': 'Faster search, and a source card for the classics',
+      'log.9.p': 'guwen now holds 15,694 titles, 20.65 million passages and about 1.67 billion characters. This round was mostly search: a term like 天下 hits nearly half a million passages, and the old code sorted the whole hit set first — 58 seconds and up, past the 60-second limit, straight into a 504. It now reads only the rows the current page needs, answers in about a second, and deep pages no longer walk every row. There is also a source card: paste a famous line and it names the author, the work and the passage; when the characters differ from the version in the corpus, the differing characters are marked, so a misquote does not pass for the original.',
+      'log.10.t': 'The classics site opens',
+      'log.10.p': 'A new subdomain, guwen.mujiu.net (“古卷”): the Daizhige classical corpus in SQLite, made for checking a quotation and finding its source; the front page counts the titles, passages and characters. It is the second PHP site after the question box.',
+      'log.11.t': 'The web workbench learns to make room for a phone',
+      'log.11.p': 'The last entry put DeepSeek Harness on dsh.mujiu.net; this round moved the workbench toward the phone. In portrait the title above the chat was clipped to a fragment, so on a small upright screen it is hidden. In landscape the right panel no longer covers the conversation: it takes the right 40% and the chat keeps the rest, narrowing with the panel as it slides; the pane being typed into stays bright while the other dims, and the panel holds still while the keyboard lifts the page. Swiping in from either screen edge pulls out that side’s column. The composer moves above the keyboard (its bottom at 62% of the window in portrait, 42% in landscape), and rotating the phone resets the page instead of leaving half a screen of blank space. Opening an old session fetches only the latest turn first — the longest session’s first screen went from 3.03 MB to 0.62 MB — and a small pill in the conversation header shows what this session has used and what is left. All of it is small plugins bolted onto the web client: turn off the one you do not want and the rest stay.',
+      'log.13.t': 'Task progress on the phone’s lock screen',
+      'log.13.p': 'The workbench can now be installed to the phone’s home screen; one tap on “enable lock-screen notifications” and every turn — start, tool calls, finish — reaches the notification shade and the lock screen. A turn keeps a single notification that later progress updates in place instead of stacking a column in Notification Center, and progress pushes stay silent: only the end of a turn alerts once. The server signs with VAPID, the subscribe endpoints require a token injected into the page, and keys and subscriptions stay on the server. One known iOS quirk: the same progress can show up twice, about twenty seconds apart, because of when the system coalesces pushes; no workaround found yet.',
+      'log.12.t': 'The right sidebar can walk the server’s files',
+      'log.12.p': 'The sidebar used to show only the current workspace. It now has a “server files” page: type any absolute path into the box and it opens, including places like /etc/nginx and /var/log/nginx; parent, home, show-hidden, reload and the entry list sit on top, and every preview header gained a “containing folder” button that jumps back to where the file lives. The listing comes from a new /x/server-files endpoint behind the same login check as file reads; it returns names, types and sizes only, is read-only — no rename, no upload — and caps a folder at 2,000 entries. The previewers grew too: audio (mp3/wav/ogg/m4a/flac), video (mp4/webm/mov) and fonts (ttf/otf/woff2) now open in the sidebar.',
       'log.4.t': 'Bilingual mode, in-page assistant & share cards',
       'log.4.p': 'The whole page switches between Chinese and English; an in-page assistant; SEO, share cards and a favicon; a sticky header that highlights the current section; and full readability with JavaScript turned off.',
       'log.6.t': 'Direction gate + life side + photo wall',
@@ -340,10 +378,20 @@ window.MUJIU = (function () {
       'log.1d.p': 'Offline caching, self-hosted fonts and a dark manifest — no more overseas font CDN dependency.',
       'log.1e.t': 'The busiest day in the logs',
       'log.1e.p': '17,537 requests in one day — 12,000 of them from a single curl crawler. Real visitors were far fewer.',
-      'log.1f.t': 'The first access log entry',
-      'log.1f.p': 'The first request was recorded at 15:49; 2048 and Snake were played that same day, back when Snake still returned 500.',
-      'log.note': 'Nothing was logged before this: 08-26 is the earliest day in the logs. These dates come from commit history and server logs.',
-      'log.legend': 'Version numbers v1.0 → v4.2 group the big rewrites — not every commit gets a number.',
+      'log.1f.t': 'The terminal homepage goes live',
+      'log.1f.p': 'Picked an open-source terminal-style homepage, replaced its personal details, education and project list, built it and pushed it to the server. The first request was logged at 15:49.',
+      'log.1g.t': 'Mini-game scoring reworked',
+      'log.1g.p': 'Two mini-games traded their vague "best" counter for a clear win count, and a duplicated command in the homepage help list was cleaned up.',
+      'log.1h.t': 'The anonymous question box goes live',
+      'log.1h.p': 'A new "ask" subdomain opened: no login, and every question and reply is public. It brought PHP to the server for the first time, took the single-file-plus-SQLite route, and got its own HTTPS certificate.',
+      'log.1i.t': 'The question box gets its plan',
+      'log.1i.p': 'Settled what the "ask" subdomain should be — anonymous questions, all public. The day went into thinking it through; the server was left alone.',
+      'log.1j.t': 'The game site opens',
+      'log.1j.p': 'The main domain finally resolved from outside — with DNS and CDN caches in the way, the new icon and title took a while to appear. A game subdomain opened the same day, collecting eight single-file mini-games behind a terminal-style index.',
+      'log.1k.t': 'Starting from a bare server',
+      'log.1k.p': 'Bought the domain and rented a small Hong Kong box (2 cores / 2 GB), cleared out the previous tenant\u2019s containers and old services, set up swap and a firewall. The rule settled that day still holds: the main domain is the shopfront, subdomains hold the experiments, and private tools never get a DNS record.',
+      'log.note': 'The earliest entries were reconstructed from the build notes of those days; from 08-26 on, the server access logs back them up.',
+      'log.legend': 'Version numbers v1.0 → v5.4 group the big rewrites — not every commit gets a number.',
       'server.title': 'Server dashboard', 'server.sub': 'live · refreshed every 5s',
       'server.visitors': 'visitors', 'server.visitors.sub': 'unique in the last 60s',
       'server.cpu': 'CPU', 'server.mem': 'memory', 'server.disk': 'disk',
@@ -365,7 +413,7 @@ window.MUJIU = (function () {
       'ct.h3': 'Got an idea?', 'ct.p': 'Network services, small tools, anything — feel free to write.',
       'ct.cta': '✉ Write an email', 'ct.mailbox': "Fan Xuyang's inbox",
       'foot.easter': 'Keyboard easter egg: ↑↑↓↓←→←→BA',
-      'foot.ver': 'v4.2', 'foot.updated': 'updated',
+      'foot.ver': 'v5.4', 'foot.updated': 'updated',
       'unit.people': 'online', 'unit.req': 'req', 'unit.day': 'd', 'unit.hour': 'h', 'unit.up': 'up',
       'toast.theme': 'Theme: {name}',
       'toast.theme.sync': 'Theme: {name} · synced everywhere',
@@ -1503,9 +1551,44 @@ window.MUJIU = (function () {
 
   <!-- 更新日志（版本号是按几次大改归纳的，不是每次提交都编号） -->
   <section id="changelog" data-mode="tech">
-    <div class="sec-head"><span class="arrow">▸</span><span class="title" data-i18n="log.title">更新日志</span><span class="sub" data-i18n="log.sub">changelog · 含服务器日志里的更早记录</span></div>
+    <div class="sec-head"><span class="arrow">▸</span><span class="title" data-i18n="log.title">更新日志</span><span class="sub" data-i18n="log.sub">changelog · 含 08-25 起的建站记录</span></div>
     <div class="card reveal">
       <div class="timeline">
+        <div class="tl">
+          <span class="d">2026-11-21</span>
+          <h4><span data-i18n="log.13.t">手机锁屏上能看到任务进展</span><span class="v">v5.4</span></h4>
+          <p data-i18n="log.13.p">工作台现在可以装到手机主屏幕上，点一次「开启锁屏通知」，之后每轮任务开始、调用工具、结束都会推到通知栏和锁屏：同一轮只占一条通知，新的进展就地把旧的替换掉，不在通知中心堆一列；进度推送默认不出声，只有任务结束才提醒一次。服务端用 VAPID 签名，订阅接口要带页面里注入的令牌，密钥和订阅都只存在服务器上。已知 iOS 偶尔会把同一条进展先后显示两次、相隔二十秒左右，是系统合并通知的时机问题，暂时没找到绕开的办法。</p>
+        </div>
+        <div class="tl">
+          <span class="d">2026-11-21</span>
+          <h4><span data-i18n="log.12.t">右侧栏能翻服务器的文件了</span><span class="v">v5.3</span></h4>
+          <p data-i18n="log.12.p">工作台的右侧栏原来只能看当前工作区的文件，这轮多了一个「服务器文件」页：路径框里输绝对路径，/etc/nginx、/var/log/nginx 这类工作区外的目录也能进；上一级、主目录、隐藏文件开关、重新读取都在顶上，任何文件预览的头部还多了「所在目录」，一步跳回它所在的文件夹。目录列表走新加的 /x/server-files，和取文件一样要过登录校验，只返回名称、类型、大小，只读，不能改名和上传，单层最多 2000 项。顺手把能打开的类型补齐了：音频 mp3/wav/ogg/m4a/flac、视频 mp4/webm/mov、字体 ttf/otf/woff2，都能在右侧栏里直接看或听。</p>
+        </div>
+        <div class="tl">
+          <span class="d">2026-11-21</span>
+          <h4><span data-i18n="log.11.t">网页工作台开始迁就手机</span><span class="v">v5.2</span></h4>
+          <p data-i18n="log.11.p">把 dsh.mujiu.net 上那个 DeepSeek Harness 工作台往手机上挪了一轮：竖屏时对话上方那行标题被挤得只剩半截，小屏竖屏干脆藏掉；横屏时右侧栏不再整屏盖住对话，改成右侧 40%、聊天占其余的分栏，开关时聊天跟着收窄，正在打字的一侧亮、另一侧压暗，键盘把页面上顶时右栏钉住不动；从屏幕左右边缘往中间划，就能拉出两侧栏。输入框会自己挪到键盘上方（竖屏停在窗口 62%、横屏 42%），转屏后整页复位，不再留半屏空白。打开旧会话时首屏只取最近一轮，最长的会话从 3.03 MB 降到 0.62 MB；会话右上角还多了个小胶囊，这轮用了多少、余额还剩多少，一眼能看到。这些都是挂在网页客户端上的小插件，不想要哪一项，单独关掉就行。</p>
+        </div>
+        <div class="tl">
+          <span class="d">2026-11-20</span>
+          <h4><span data-i18n="log.7.t">服务器上多了个网页工作台</span><span class="v">v5.1</span></h4>
+          <p data-i18n="log.7.p">把 DeepSeek Harness 的网页版挂到了 dsh.mujiu.net：以前只能开终端用的 agent，现在浏览器打开就能接着干活；nginx 反代、独立证书、口令鉴权和 systemd 守护一样没少。装的时候 2G 内存被 OOM 杀过一次，补了 2G swap 才稳住。</p>
+        </div>
+        <div class="tl">
+          <span class="d">2026-11-20</span>
+          <h4><span data-i18n="log.8.t">两个党课学习站上线</span><span class="v">v5.0</span></h4>
+          <p data-i18n="log.8.p">study.mujiu.net「知史」收了 400 道题、每题带解析，可以按「全部题目 / 我的错题 / 已收藏 / 原题辨析」筛；learn.mujiu.net「北洋研习」把第九十期复习手册拆成提纲、六类题型攻略、选择与填空自测、简答闪卡、往年真题和 57 页全文，配 109 道自测题和原版 PDF。两个站的进度都只存在浏览器里，不往服务器传；发布也换了做法：每次构建放进 releases/，current 是软链，回滚只换一个链接。</p>
+        </div>
+        <div class="tl">
+          <span class="d">2026-11-19</span>
+          <h4><span data-i18n="log.9.t">古籍站：检索提速 + 名句出处卡</span><span class="v">v4.4</span></h4>
+          <p data-i18n="log.9.p">guwen 现在收了 15,694 部书、2,065 万段、约 16.7 亿字。这轮主要在修检索：「天下」这种几十万处的词，原来得把整个命中集排一遍，实测 58 秒以上、超过 nginx 的 60 秒上限，直接 504；现在只取当前页需要的行，基本秒开，翻到很深的页码也不用逐行走一遍。另加了一张出处卡：贴一句名句，先报作者、篇目和第几段；字句和库里版本不一致时，会把不同的字标出来，免得把误引当成原文。</p>
+        </div>
+        <div class="tl">
+          <span class="d">2026-10-09</span>
+          <h4><span data-i18n="log.10.t">古籍站上线（「古卷」）</span><span class="v">v4.3</span></h4>
+          <p data-i18n="log.10.p">新子站 guwen.mujiu.net：把殆知阁古代文献那套语料放进 SQLite，用来查原文、核出处；首页直接写着收了多少部书、多少段、多少字。这是继留言箱之后第二个跑 PHP 的子站。</p>
+        </div>
         <div class="tl">
           <span class="d">2026-10-08</span>
           <h4><span data-i18n="log.6.t">方向分流门 + 生活向 + 照片墙</span><span class="v">v4.2</span></h4>
@@ -1547,19 +1630,44 @@ window.MUJIU = (function () {
           <p data-i18n="log.1d.p">离线缓存、自托管字体与深色主题 manifest，去掉境外字体 CDN 依赖。</p>
         </div>
         <div class="tl">
+          <span class="d">2026-09-17</span>
+          <h4 data-i18n="log.1g.t">小游戏计分返工</h4>
+          <p data-i18n="log.1g.p">把井字棋和扫雷的计分从含糊的「best」改成看得懂的赢局数；顺手修掉主站 help 列表里重复的命令。</p>
+        </div>
+        <div class="tl">
           <span class="d">2026-09-04</span>
           <h4 data-i18n="log.1e.t">日志里最忙的一天</h4>
           <p data-i18n="log.1e.p">单日 17,537 次请求 —— 其中 12,000 次来自某个用 curl 的爬虫，真实访客远没有这么多。</p>
         </div>
         <div class="tl">
+          <span class="d">2026-09-03</span>
+          <h4 data-i18n="log.1h.t">匿名提问箱上线</h4>
+          <p data-i18n="log.1h.p">「ask」子站上线：不用登录，所有提问与回复都公开。为了它第一次在这台服务器上装 PHP，走的是单文件程序加 SQLite 的路子，并给子域名签了 HTTPS 证书。</p>
+        </div>
+        <div class="tl">
+          <span class="d">2026-08-29</span>
+          <h4 data-i18n="log.1i.t">定下提问箱的方案</h4>
+          <p data-i18n="log.1i.p">定下「ask」子站要做什么：匿名提问、全部公开。这天只把做法想清楚，没有动服务器。</p>
+        </div>
+        <div class="tl">
+          <span class="d">2026-08-27</span>
+          <h4 data-i18n="log.1j.t">游戏站开张</h4>
+          <p data-i18n="log.1j.p">主站终于能从外网打开（中间隔着 DNS 与 CDN 缓存，图标和标题改了迟迟不生效）；同一天开了游戏子站，收了八款单文件小游戏，目录页也做成终端样式。</p>
+        </div>
+        <div class="tl">
           <span class="d">2026-08-26</span>
-          <h4 data-i18n="log.1f.t">第一次留下访问日志</h4>
-          <p data-i18n="log.1f.p">15:49 记录到第一条请求；小游戏站的 2048 与贪吃蛇当天就有人玩，那会儿贪吃蛇还会返回 500。</p>
+          <h4 data-i18n="log.1f.t">终端主页第一次上线</h4>
+          <p data-i18n="log.1f.p">挑了一个开源的终端风主页，换掉里面的个人信息、教育经历与项目清单，打包推上服务器；15:49 服务器留下第一条访问记录。</p>
+        </div>
+        <div class="tl">
+          <span class="d">2026-08-25</span>
+          <h4 data-i18n="log.1k.t">从一台空服务器开始</h4>
+          <p data-i18n="log.1k.p">买下域名、租了一台香港的小服务器（2 核 2G），清掉前一位租客留下的容器与旧服务，配好交换分区和防火墙；那天定下的原则用到现在：主域名撑门面，子域名放玩具，私密工具不解析域名。</p>
         </div>
       </div>
       <p style="margin-top:16px;padding-top:14px;border-top:1px solid var(--line)">
-        <span data-i18n="log.note">再往前的日子没有留下访问记录，08-26 是日志里最早的一天；上面这些日期来自提交记录与服务器日志。</span>
-        <br /><span style="color:var(--text-300);font-size:12px" data-i18n="log.legend">版本号 v1.0 → v4.2 是按几次大改归纳的，不是每次提交都编号。</span>
+        <span data-i18n="log.note">08-25 起这几条整理自当时的建站记录，08-26 起另有服务器访问日志佐证。</span>
+        <br /><span style="color:var(--text-300);font-size:12px" data-i18n="log.legend">版本号 v1.0 → v5.2 是按几次大改归纳的，不是每次提交都编号。</span>
       </p>
     </div>
   </section>
@@ -1654,7 +1762,7 @@ window.MUJIU = (function () {
 
   <footer>
     <div>© <span id="year"></span> <span class="nb">樊旭阳</span> · <span class="g">mujiu.net</span> · <a href="https://mujiu.net" target="_blank" rel="noopener">mujiu.net</a></div>
-    <div style="margin-top:6px"><span class="ver" data-i18n="foot.ver">v4.2</span> · <span data-i18n="foot.updated">更新于</span> 2026-10-08</div>
+    <div style="margin-top:6px"><span class="ver" data-i18n="foot.ver">v5.2</span> · <span data-i18n="foot.updated">更新于</span> 2026-11-21</div>
     <div style="margin-top:6px" data-i18n="foot.easter">试试键盘彩蛋：↑↑↓↓←→←→BA</div>
   </footer>
 </div>
