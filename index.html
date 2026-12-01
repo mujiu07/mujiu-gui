@@ -179,6 +179,8 @@ window.MUJIU = (function () {
       'explore.2.t1': '嵌入式', 'explore.2.t2': '选型',
       'explore.3.t1': '人设', 'explore.3.t2': '知识库',
       'log.title': '更新日志', 'log.sub': 'changelog · 含 08-25 起的建站记录',
+      'log.15.t': '小助手记得这次访问说过的话',
+      'log.15.p': '同一场对话里现在能接住上文：问「那古卷呢」不用把前一句重讲一遍，它知道自己刚聊到哪。对话只存在这个标签页里，刷新还在，关掉就没了；不想接着聊就点「换个话题」。服务端仍然不落库、不记 IP 明文。它还会顺带知道你在看哪一节、界面用的哪种语言，答的时候能顺着上面那节说。再顺手把带回服务端的上下文从 8 条提到 16 条，多问几轮也不会忘。',
       'log.14.t': '主页换了批内容：项目从三个到六个',
       'log.14.p': '作品区补上专注小蛙、古卷、铸律和观微，四个都是还在长的东西；另开一节「在探索」，放本地大模型、ESP32 和这个小助手自己。同时把学院改成完整说法「天津大学香港理工大学深圳未来技术学院（内地与港澳合作办学）」——之前写成两所学校，不准确。顺手修了三处：手机上顶栏被挤成竖排单字、页脚把域名写了两遍、页脚版本号的兜底值还停在 v5.2。子站计数从 3 改成 5。',
       'log.7.t': '服务器上多了个网页工作台',
@@ -226,7 +228,7 @@ window.MUJIU = (function () {
       'log.1k.t': '从一台空服务器开始',
       'log.1k.p': '买下域名、租了一台香港的小服务器（2 核 2G），清掉前一位租客留下的容器与旧服务，配好交换分区和防火墙；那天定下的原则用到现在：主域名撑门面，子域名放玩具，私密工具不解析域名。',
       'log.note': '08-25 起这几条整理自当时的建站记录，08-26 起另有服务器访问日志佐证。',
-      'log.legend': '版本号 v1.0 → v5.5 是按几次大改归纳的，不是每次提交都编号。',
+      'log.legend': '版本号 v1.0 → v5.6 是按几次大改归纳的，不是每次提交都编号。',
       'server.title': '服务器仪表盘', 'server.sub': 'live · 每 5 秒刷新',
       'server.visitors': '在线访客', 'server.visitors.sub': '最近 60 秒内来过的人',
       'server.cpu': 'CPU', 'server.mem': '内存', 'server.disk': '磁盘',
@@ -241,6 +243,8 @@ window.MUJIU = (function () {
       'asst.q1': '你是谁？', 'asst.q2': '这个站怎么搭的？', 'asst.q3': '有哪些项目？',
       'asst.q4': '最近更新了什么？', 'asst.q5': '服务器什么配置？', 'asst.q6': '怎么联系你？',
       'asst.q7': '他最近在做什么？', 'asst.q8': '专注小蛙是什么？',
+      'asst.reset': '换个话题',
+      'asst.resume': '接着刚才那段，直接问就行；不想接就点换个话题',
       'asst.thinking': '正在想…',
       'asst.error': '连不上了，稍后再试；也可以直接发邮件 inbox@mujiu.net',
       'asst.noscript': '站内小助手需要 JavaScript 才能用；想直接联系请往下看页面底部的邮箱。',
@@ -249,7 +253,7 @@ window.MUJIU = (function () {
       'ct.h3': '聊聊想法？', 'ct.p': '网络服务、小工具、随便什么…… 欢迎来信交流。',
       'ct.cta': '✉ 写封邮件', 'ct.mailbox': '樊旭阳 的信箱',
       'foot.easter': '试试键盘彩蛋：↑↑↓↓←→←→BA',
-      'foot.ver': 'v5.5', 'foot.updated': '更新于',
+      'foot.ver': 'v5.6', 'foot.updated': '更新于',
       'unit.people': '人', 'unit.req': '次', 'unit.day': '天', 'unit.hour': '小时', 'unit.up': '已运行',
       'toast.theme': '主题：{name}',
       'toast.theme.sync': '主题：{name} · 已同步全站',
@@ -385,6 +389,8 @@ window.MUJIU = (function () {
       'explore.2.t1': 'embedded', 'explore.2.t2': 'picking parts',
       'explore.3.t1': 'persona', 'explore.3.t2': 'knowledge base',
       'log.title': 'Changelog', 'log.sub': 'changelog · including build notes from 08-25 onward',
+      'log.15.t': 'The assistant remembers this visit',
+      'log.15.p': 'Within one conversation it can now follow the thread: ask “and Guwen?” and it does not need the previous sentence again. The transcript lives in this tab only - still there after a refresh, gone when the tab closes - and “New topic” wipes it. The server still stores no transcript and no plaintext IP. It also knows which section you are reading and which language the page is in, so an answer can pick up from there. The history sent back to the server went from 8 messages to 16, so multi-hop questions no longer fall off the end.',
       'log.14.t': 'A new batch of content: projects from three to six',
       'log.14.p': 'The projects section gained Focus Frog, Guwen, LAWFORGE and Guanwei - four things still growing. A new section, Exploring, holds local models, the ESP32 detour and this assistant itself. The school line now reads TJU-PolyU Shenzhen Future Technology School, a mainland-Hong Kong joint programme; naming two universities separately was not accurate. Three fixes along the way: the phone top bar was breaking into vertical characters, the footer printed mujiu.net twice, and the version fallback still said v5.2. Sub-site count went from 3 to 5.',
       'log.7.t': 'A web workbench on the server',
@@ -432,7 +438,7 @@ window.MUJIU = (function () {
       'log.1k.t': 'Starting from a bare server',
       'log.1k.p': 'Bought the domain and rented a small Hong Kong box (2 cores / 2 GB), cleared out the previous tenant\u2019s containers and old services, set up swap and a firewall. The rule settled that day still holds: the main domain is the shopfront, subdomains hold the experiments, and private tools never get a DNS record.',
       'log.note': 'The earliest entries were reconstructed from the build notes of those days; from 08-26 on, the server access logs back them up.',
-      'log.legend': 'Version numbers v1.0 → v5.5 group the big rewrites - not every commit gets a number.',
+      'log.legend': 'Version numbers v1.0 → v5.6 group the big rewrites - not every commit gets a number.',
       'server.title': 'Server dashboard', 'server.sub': 'live · refreshed every 5s',
       'server.visitors': 'visitors', 'server.visitors.sub': 'unique in the last 60s',
       'server.cpu': 'CPU', 'server.mem': 'memory', 'server.disk': 'disk',
@@ -447,6 +453,8 @@ window.MUJIU = (function () {
       'asst.q1': 'Who are you?', 'asst.q2': 'How was this site built?', 'asst.q3': 'What projects are there?',
       'asst.q4': 'What is new?', 'asst.q5': 'What is the server like?', 'asst.q6': 'How can I reach you?',
       'asst.q7': 'What is he working on?', 'asst.q8': 'What is Focus Frog?',
+      'asst.reset': 'New topic',
+      'asst.resume': 'Picking up where you left off — just ask; hit New topic to start clean',
       'asst.thinking': 'Thinking…',
       'asst.error': 'Cannot reach it right now — try again later, or just email inbox@mujiu.net',
       'asst.noscript': 'The in-page assistant needs JavaScript; for a direct reply see the email address at the bottom of the page.',
@@ -455,7 +463,7 @@ window.MUJIU = (function () {
       'ct.h3': 'Got an idea?', 'ct.p': 'Network services, small tools, anything — feel free to write.',
       'ct.cta': '✉ Write an email', 'ct.mailbox': "Fan Xuyang's inbox",
       'foot.easter': 'Keyboard easter egg: ↑↑↓↓←→←→BA',
-      'foot.ver': 'v5.5', 'foot.updated': 'updated',
+      'foot.ver': 'v5.6', 'foot.updated': 'updated',
       'unit.people': 'online', 'unit.req': 'req', 'unit.day': 'd', 'unit.hour': 'h', 'unit.up': 'up',
       'toast.theme': 'Theme: {name}',
       'toast.theme.sync': 'Theme: {name} · synced everywhere',
@@ -1685,6 +1693,11 @@ window.MUJIU = (function () {
       <div class="timeline">
         <div class="tl">
           <span class="d">2026-12-02</span>
+          <h4><span data-i18n="log.15.t">小助手记得这次访问说过的话</span><span class="v">v5.6</span></h4>
+          <p data-i18n="log.15.p">同一场对话里现在能接住上文：问「那古卷呢」不用把前一句重讲一遍，它知道自己刚聊到哪。对话只存在这个标签页里，刷新还在，关掉就没了；不想接着聊就点「换个话题」。服务端仍然不落库、不记 IP 明文。它还会顺带知道你在看哪一节、界面用的哪种语言，答的时候能顺着上面那节说。再顺手把带回服务端的上下文从 8 条提到 16 条，多问几轮也不会忘。</p>
+        </div>
+        <div class="tl">
+          <span class="d">2026-12-02</span>
           <h4><span data-i18n="log.14.t">主页换了批内容：项目从三个到六个</span><span class="v">v5.5</span></h4>
           <p data-i18n="log.14.p">作品区补上专注小蛙、古卷、铸律和观微，四个都是还在长的东西；另开一节「在探索」，放本地大模型、ESP32 和这个小助手自己。同时把学院改成完整说法「天津大学香港理工大学深圳未来技术学院（内地与港澳合作办学）」——之前写成两所学校，不准确。顺手修了三处：手机上顶栏被挤成竖排单字、页脚把域名写了两遍、页脚版本号的兜底值还停在 v5.2。子站计数从 3 改成 5。</p>
         </div>
@@ -1855,6 +1868,7 @@ window.MUJIU = (function () {
           <button class="chip" type="button" data-q="q6" data-i18n="asst.q6">怎么联系你？</button>
           <button class="chip" type="button" data-q="q7" data-i18n="asst.q7">他最近在做什么？</button>
           <button class="chip" type="button" data-q="q8" data-i18n="asst.q8">专注小蛙是什么？</button>
+          <button class="chip" type="button" id="asstReset" data-i18n="asst.reset">换个话题</button>
         </div>
         <div class="ask">
           <input id="asstInput" type="text" autocomplete="off" data-i18n-ph="asst.ph" placeholder="输入问题，或点下面的问题…" aria-label="向站内小助手提问" />
@@ -1898,7 +1912,7 @@ window.MUJIU = (function () {
 
   <footer>
     <div>© <span id="year">2026</span> <span class="nb">樊旭阳</span> · <a class="g" href="https://mujiu.net" target="_blank" rel="noopener">mujiu.net</a></div>
-    <div style="margin-top:6px"><span class="ver" data-i18n="foot.ver">v5.5</span> · <span data-i18n="foot.updated">更新于</span> 2026-12-02</div>
+    <div style="margin-top:6px"><span class="ver" data-i18n="foot.ver">v5.6</span> · <span data-i18n="foot.updated">更新于</span> 2026-12-02</div>
     <div style="margin-top:6px" data-i18n="foot.easter">试试键盘彩蛋：↑↑↓↓←→←→BA</div>
   </footer>
 </div>
@@ -2325,11 +2339,42 @@ window.MUJIU = (function () {
     var chips = document.getElementById('asstChips');
     if (!input || !reply || !send) return;
 
-    var MAX_MSGS = 8;        // 最多带回服务端多少条历史
+    var MAX_MSGS = 16;              // 最多带回服务端多少条历史（约 8 个来回）
+    var STORE_KEY = 'mujiu_chat';   // 本次访问的对话只存在这个标签页里，关掉就没了
     var history = [];
     var busy = false;
 
-    function trim() { if (history.length > MAX_MSGS) history = history.slice(-MAX_MSGS); }
+    function save() {
+      try { sessionStorage.setItem(STORE_KEY, JSON.stringify(history)); } catch (e) {}
+    }
+    function restore() {
+      try {
+        var raw = sessionStorage.getItem(STORE_KEY);
+        if (!raw) return;
+        var a = JSON.parse(raw);
+        if (Array.isArray(a)) history = a.slice(-MAX_MSGS);
+      } catch (e) { history = []; }
+      if (history.length) show(t('asst.resume'), true);
+    }
+    function clear() {
+      history = [];
+      save();
+      show('', false);
+    }
+    // 访客此刻在看哪一节：给服务端做一句附注，回答能顺着上文说
+    function currentSection() {
+      var list = document.querySelectorAll('section[id]');
+      var best = '';
+      for (var i = 0; i < list.length; i++) {
+        if (list[i].getBoundingClientRect().top <= 140) best = list[i].id;
+      }
+      return best;
+    }
+    function currentLang() {
+      return (document.documentElement.lang || '').indexOf('en') === 0 ? 'en' : 'zh';
+    }
+
+    function trim() { if (history.length > MAX_MSGS) history = history.slice(-MAX_MSGS); save(); }
     function show(text, dim) { reply.textContent = text; reply.classList.toggle('dim', !!dim); }
 
     function submit() {
@@ -2349,7 +2394,7 @@ window.MUJIU = (function () {
       fetch('./api/chat.php', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ messages: history })
+        body: JSON.stringify({ messages: history, ctx: { section: currentSection(), lang: currentLang() } })
       }).then(function (res) {
         if (!res.ok || !res.body) throw new Error('http ' + res.status);
         var reader = res.body.getReader();
@@ -2396,8 +2441,12 @@ window.MUJIU = (function () {
       });
     }
 
+    var reset = document.getElementById('asstReset');
+    if (reset) reset.addEventListener('click', function () { if (!busy) { clear(); input.focus(); } });
+
     if (chips) {
       chips.querySelectorAll('.chip').forEach(function (b) {
+        if (b === reset) return;   // 「换个话题」不是提问，别走发送
         b.addEventListener('click', function () {
           if (busy) return;
           input.value = (b.textContent || '').trim();
@@ -2407,6 +2456,7 @@ window.MUJIU = (function () {
     }
     send.addEventListener('click', submit);
     input.addEventListener('keydown', function (e) { if (e.key === 'Enter') submit(); });
+    restore();
   })();
 
   // 13) 板块高亮（scrollspy）：当前所在板块在顶栏第二行加亮
