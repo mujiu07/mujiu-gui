@@ -179,6 +179,8 @@ window.MUJIU = (function () {
       'explore.2.t1': '嵌入式', 'explore.2.t2': '选型',
       'explore.3.t1': '人设', 'explore.3.t2': '知识库',
       'log.title': '更新日志', 'log.sub': 'changelog · 含 08-25 起的建站记录',
+      'log.16.t': '期末版：分身更像一个人了',
+      'log.16.p': '这一轮没动页面设计，改的都是分身本身：补齐了性格、兴趣、生活偏好和价值观，让它能结合已知的资料回答没预设过的问题，也分得清哪些是他自己说过的、哪些只是推测、哪些不知道。身份还是那句「是数字分身」，彩蛋留着。另外把问答测试跑了一轮，隐私边界和服务端的输出过滤又收了一遍，历史版本也归档理清了。页面版本仍是 v5.6。',
       'log.15.t': '小助手记得这次访问说过的话',
       'log.15.p': '同一场对话里现在能接住上文：问「那古卷呢」不用把前一句重讲一遍，它知道自己刚聊到哪。对话只存在这个标签页里，刷新还在，关掉就没了；不想接着聊就点「换个话题」。服务端仍然不落库、不记 IP 明文。它还会顺带知道你在看哪一节、界面用的哪种语言，答的时候能顺着上面那节说。再顺手把带回服务端的上下文从 8 条提到 16 条，多问几轮也不会忘。',
       'log.14.t': '主页换了批内容：项目从三个到六个',
@@ -389,6 +391,8 @@ window.MUJIU = (function () {
       'explore.2.t1': 'embedded', 'explore.2.t2': 'picking parts',
       'explore.3.t1': 'persona', 'explore.3.t2': 'knowledge base',
       'log.title': 'Changelog', 'log.sub': 'changelog · including build notes from 08-25 onward',
+      'log.16.t': 'Final-term pass: the twin talks more like a person',
+      'log.16.p': 'No visual change this round - the work went into the twin itself: a fuller layer of character, interests, daily habits and values, so it can answer questions nobody scripted, while keeping apart what he actually said, what is only inference, and what it does not know. The identity line still says digital twin, easter egg intact. The Q&A suite was run end to end, the privacy edges and the server-side output filter were tightened, and the older versions are archived. The page stays v5.6.',
       'log.15.t': 'The assistant remembers this visit',
       'log.15.p': 'Within one conversation it can now follow the thread: ask “and Guwen?” and it does not need the previous sentence again. The transcript lives in this tab only - still there after a refresh, gone when the tab closes - and “New topic” wipes it. The server still stores no transcript and no plaintext IP. It also knows which section you are reading and which language the page is in, so an answer can pick up from there. The history sent back to the server went from 8 messages to 16, so multi-hop questions no longer fall off the end.',
       'log.14.t': 'A new batch of content: projects from three to six',
@@ -1692,6 +1696,11 @@ window.MUJIU = (function () {
     <div class="card reveal">
       <div class="timeline">
         <div class="tl">
+          <span class="d">2026-12-03</span>
+          <h4><span data-i18n="log.16.t">期末版：分身更像一个人了</span><span class="v">v5.6</span></h4>
+          <p data-i18n="log.16.p">这一轮没动页面设计，改的都是分身本身：补齐了性格、兴趣、生活偏好和价值观，让它能结合已知的资料回答没预设过的问题，也分得清哪些是他自己说过的、哪些只是推测、哪些不知道。身份还是那句「是数字分身」，彩蛋留着。另外把问答测试跑了一轮，隐私边界和服务端的输出过滤又收了一遍，历史版本也归档理清了。页面版本仍是 v5.6。</p>
+        </div>
+        <div class="tl">
           <span class="d">2026-12-02</span>
           <h4><span data-i18n="log.15.t">小助手记得这次访问说过的话</span><span class="v">v5.6</span></h4>
           <p data-i18n="log.15.p">同一场对话里现在能接住上文：问「那古卷呢」不用把前一句重讲一遍，它知道自己刚聊到哪。对话只存在这个标签页里，刷新还在，关掉就没了；不想接着聊就点「换个话题」。服务端仍然不落库、不记 IP 明文。它还会顺带知道你在看哪一节、界面用的哪种语言，答的时候能顺着上面那节说。再顺手把带回服务端的上下文从 8 条提到 16 条，多问几轮也不会忘。</p>
@@ -1912,7 +1921,7 @@ window.MUJIU = (function () {
 
   <footer>
     <div>© <span id="year">2026</span> <span class="nb">樊旭阳</span> · <a class="g" href="https://mujiu.net" target="_blank" rel="noopener">mujiu.net</a></div>
-    <div style="margin-top:6px"><span class="ver" data-i18n="foot.ver">v5.6</span> · <span data-i18n="foot.updated">更新于</span> 2026-12-02</div>
+    <div style="margin-top:6px"><span class="ver" data-i18n="foot.ver">v5.6</span> · <span data-i18n="foot.updated">更新于</span> 2026-12-03</div>
     <div style="margin-top:6px" data-i18n="foot.easter">试试键盘彩蛋：↑↑↓↓←→←→BA</div>
   </footer>
 </div>
